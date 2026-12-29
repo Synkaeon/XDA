@@ -1,0 +1,86 @@
+[CENTER][IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/banner.png[/IMG]
+
+[SIZE=6][B][COLOR=rgb(124, 110, 245)]{device}[/COLOR]
+[{codenames}][/B][/SIZE]
+
+[SIZE=5][B]Synkaeon {version} | Android {android}[/B][/SIZE]
+
+Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, with deep customization that doesn't get in the way. The name joins "synk", from "sync", and "aeon", a very long span of time.
+
+[URL='https://xdaforums.com/m/joeyhuab.4936496/']Joey[/URL] - Founder/Lead Developer
+[URL='https://github.com/johnmart19']Ivan Martynov[/URL], [URL='https://github.com/QuinceROMs']Quince[/URL], [URL='https://github.com/ahmedtohamy1']Ahmed Tohamy[/URL], [URL='https://github.com/NullCode1337']NullCode[/URL] - Source contributors
+
+[IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/features.png[/IMG][/CENTER]
+
+[LIST]
+[*][B]Synk Lab:[/B] all customization in one place in Settings
+[*][B]Themes:[/B] fonts, emoji, icon packs, Monet settings, Liquid Glass, volume panel styles, boot and screen off animations
+[*][B]Lock screen:[/B] clock styles, widgets, Now Playing, edge light, weather, charging animations
+[*][B]Status bar:[/B] dynamic island, battery styles and battery bar, network traffic, clock styles, custom logo
+[*][B]Quick settings:[/B] panel styles, header image, slider styles, tile layout and animations
+[*][B]Notifications:[/B] open apps in a bubble, compact heads-up, themed app icons
+[*][B]Extras:[/B] shake and three-finger gestures, Smart Pixels, per-app sensor block
+{device_features}[/LIST]
+
+[CENTER][IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/known-issues.png[/IMG]
+
+[SIZE=5][B][COLOR=red]DO NOT FLASH GAPPS, THEY ARE ALREADY INCLUDED[/COLOR][/B][/SIZE][/CENTER]
+
+{issues}
+[CENTER]Found something else? Send a log in the chat or in this thread.
+
+[IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/installation.png[/IMG][/CENTER]
+
+[SPOILER="Installation"]
+[SIZE=5][B][COLOR=rgb(124, 110, 245)]First time install[/COLOR][/B][/SIZE]
+[COLOR=red][B]This wipes your phone. Back up your files first.[/B][/COLOR]
+{firmware}[LIST=1]
+{steps}[*]Optional: reboot to recovery again to sideload add-ons (e.g. Magisk)
+[*]Reboot to system
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(124, 110, 245)]Update[/COLOR][/B][/SIZE]
+[LIST=1]
+[*]Reboot to recovery
+[*]Go to Apply update -> Apply from ADB
+[*]adb sideload rom.zip (replace "rom" with the actual filename)
+[*]Optional: reboot to recovery again to sideload add-ons (e.g. Magisk)
+[*]Reboot to system
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(124, 110, 245)]OTA[/COLOR][/B][/SIZE]
+[LIST=1]
+[*]Check for updates in the Updater. If there is one, select "Download and install"
+[*]Reboot
+[/LIST]
+[/SPOILER]
+
+[CENTER]{donate}[URL='https://discord.gg/kRJuWw3cHW'][IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/chat.png[/IMG][/URL]
+
+[IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/source.png[/IMG][/CENTER]
+
+[TABLE]
+[TR]
+[TD][B]Android version:[/B] [URL='https://github.com/Synkaeon/manifest/tree/cnb']17 QPR2[/URL][/TD]
+[/TR]
+[TR]
+[TD][B]Security patch level:[/B] [URL='{patch_url}']{patch_name}[/URL][/TD]
+[/TR]
+[TR]
+[TD][B]Changelog:[/B] [URL='https://raw.githubusercontent.com/Synkaeon/OTA/cnb/changelogs/{codename}.txt']Synkaeon {version}[/URL][/TD]
+[/TR]
+[TR]
+[TD][B]Build author:[/B] {author}[/TD]
+[/TR]
+[TR]
+[TD][B]Kernel source:[/B] [URL]{kernel}[/URL][/TD]
+[/TR]
+[TR]
+[TD][B]Device trees:[/B] [URL]https://github.com/Synkaeon-Devices[/URL][/TD]
+[/TR]
+[TR]
+[TD][B]Source code:[/B] [URL]https://github.com/Synkaeon[/URL][/TD]
+[/TR]
+[/TABLE]
+
+[CENTER]Built on AOSP and [URL='https://github.com/LineageOS']LineageOS[/URL]. Thanks to everyone whose work is in here![/CENTER]
