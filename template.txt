@@ -13,7 +13,7 @@ Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, wi
 [IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/features.png[/IMG][/CENTER]
 
 [LIST]
-[*][B]Synk Lab:[/B] all customization in one place in Settings
+[*][B]Aeon Lab:[/B] all customization in one place in Settings
 [*][B]Themes:[/B] fonts, emoji, icon packs, Monet settings, Liquid Glass, volume panel styles, boot and screen off animations
 [*][B]Lock screen:[/B] clock styles, widgets, Now Playing, edge light, weather, charging animations
 [*][B]Status bar:[/B] dynamic island, battery styles and battery bar, network traffic, clock styles, custom logo
