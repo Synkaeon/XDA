@@ -9,7 +9,7 @@ Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, wi
 
 [URL='https://xdaforums.com/m/joeyhuab.4936496/']Joey[/URL] - Founder/Lead Developer
 [URL='https://github.com/johnmart19']Ivan Martynov[/URL], [URL='https://github.com/QuinceROMs']Quince[/URL], [URL='https://github.com/ahmedtohamy1']Ahmed Tohamy[/URL], [URL='https://github.com/NullCode1337']NullCode[/URL] - Developers
-[URL='https://delroy-pires.vercel.app/']Deruroi[/URL], [URL='https://github.com/ItsDoomOne']ItsDoomOne[/URL] - Website developers
+[URL='https://delroy-pires.vercel.app/']Deruroi[/URL], [URL='https://github.com/ItsDoomOne']ItsDoomOne[/URL], [URL='https://github.com/Ivanovskiy22350']Ivanovskiy22350[/URL] - Website developers
 
 [URL='https://synkaeon.github.io/']Website[/URL] | [URL='https://t.me/Synkaeon']Telegram updates[/URL] | [URL='https://t.me/SynkaeonChat']Telegram chat[/URL] | [URL='https://discord.gg/kRJuWw3cHW']Discord[/URL] | [URL='https://x.com/synkaeon']X[/URL]
 
