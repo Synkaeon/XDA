@@ -53,11 +53,12 @@ def main():
         images.append((part, link.strip()))
     guide = ask("Link to your own flashing guide (empty for the standard steps)", pattern=f"({url})?")
 
-    rom = re.sub(r"https://pixeldrain\.com/api/file/(\w+).*", r"https://pixeldrain.com/u/\1", build["download"])
-    steps = [f"Download the [URL='{rom}']ROM[/URL]"]
+    # The website always has the newest build, so the thread does not need a new link each time.
+    rom = f"https://synkaeon.github.io/downloads/#{codename}"
+    steps = [f"Download the latest ROM from the [URL='{rom}']website[/URL]"]
     if images:
         links = [f"[URL='{link}']{part}[/URL]" for part, link in images]
-        steps.append("Download the images from the same build: " + ", ".join(links))
+        steps.append("Download the images: " + ", ".join(links))
     if guide:
         steps += [f"Follow [URL='{guide}']this guide[/URL]", "Format data if you come from any other ROM"]
     else:

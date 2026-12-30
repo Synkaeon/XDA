@@ -8,18 +8,23 @@
 Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, with deep customization that doesn't get in the way. The name joins "synk", from "sync", and "aeon", a very long span of time.
 
 [URL='https://xdaforums.com/m/joeyhuab.4936496/']Joey[/URL] - Founder/Lead Developer
-[URL='https://github.com/johnmart19']Ivan Martynov[/URL], [URL='https://github.com/QuinceROMs']Quince[/URL], [URL='https://github.com/ahmedtohamy1']Ahmed Tohamy[/URL], [URL='https://github.com/NullCode1337']NullCode[/URL] - Source contributors
+[URL='https://github.com/johnmart19']Ivan Martynov[/URL], [URL='https://github.com/QuinceROMs']Quince[/URL], [URL='https://github.com/ahmedtohamy1']Ahmed Tohamy[/URL], [URL='https://github.com/NullCode1337']NullCode[/URL] - Developers
+[URL='https://delroy-pires.vercel.app/']Deruroi[/URL], [URL='https://github.com/ItsDoomOne']ItsDoomOne[/URL] - Website developers
+
+[URL='https://synkaeon.github.io/']Website[/URL] | [URL='https://t.me/Synkaeon']Telegram updates[/URL] | [URL='https://t.me/SynkaeonChat']Telegram chat[/URL] | [URL='https://discord.gg/kRJuWw3cHW']Discord[/URL] | [URL='https://x.com/synkaeon']X[/URL]
 
 [IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/features.png[/IMG][/CENTER]
 
 [LIST]
-[*][B]Aeon Lab:[/B] all customization in one place in Settings
-[*][B]Themes:[/B] fonts, emoji, icon packs, Monet settings, Liquid Glass, volume panel styles, boot and screen off animations
-[*][B]Lock screen:[/B] clock styles, widgets, Now Playing, edge light, weather, charging animations
-[*][B]Status bar:[/B] dynamic island, battery styles and battery bar, network traffic, clock styles, custom logo
-[*][B]Quick settings:[/B] panel styles, header image, slider styles, tile layout and animations
-[*][B]Notifications:[/B] open apps in a bubble, compact heads-up, themed app icons
-[*][B]Extras:[/B] shake and three-finger gestures, Smart Pixels, per-app sensor block
+[*][B]Aeon Lab:[/B] all customization in one place in Settings, with an optional expressive style
+[*][B]Themes:[/B] fonts, emoji, icon packs and shapes, Monet settings, Liquid Glass, volume panel styles, boot, screen off and fingerprint animations, video wallpapers, lock and unlock sounds
+[*][B]Lock screen:[/B] clock styles, widgets, Now Playing, lyrics, edge light, weather, charging animations, pulse visualizer
+[*][B]Status bar:[/B] dynamic island with progress ring, lyrics, battery styles and battery bar, network traffic monitor, clock styles, signal and Wi-Fi icons, custom logo
+[*][B]Quick settings:[/B] panel styles, header image, slider styles, compact media player, tile layout and animations
+[*][B]Notifications:[/B] open apps in a bubble, compact heads-up, essential notifications, translucent and themed app icon options
+[*][B]Gestures:[/B] back gesture arrow styles, triple tap the status bar for freeform, three-finger swipe, shake actions
+[*][B]Extras:[/B] redesigned power menu, Smart Pixels, per-app sensor block, flashlight on incoming calls
+[*][B]Updater:[/B] changelog in the update notification, and what's new after updating
 {device_features}[/LIST]
 
 [CENTER][IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/known-issues.png[/IMG]
@@ -27,7 +32,7 @@ Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, wi
 [SIZE=5][B][COLOR=red]DO NOT FLASH GAPPS, THEY ARE ALREADY INCLUDED[/COLOR][/B][/SIZE][/CENTER]
 
 {issues}
-[CENTER]Found something else? Send a log in the chat or in this thread.
+[CENTER]Found something else? Send a log in this thread, in the [URL='https://t.me/SynkaeonChat']chat[/URL] or on the [URL='https://github.com/Synkaeon/issue_tracker/issues/new/choose']issue tracker[/URL].
 
 [IMG]https://raw.githubusercontent.com/Synkaeon/.github/main/profile/xda/installation.png[/IMG][/CENTER]
 
@@ -67,7 +72,7 @@ Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, wi
 [TD][B]Security patch level:[/B] [URL='{patch_url}']{patch_name}[/URL][/TD]
 [/TR]
 [TR]
-[TD][B]Changelog:[/B] [URL='https://raw.githubusercontent.com/Synkaeon/OTA/cnb/changelogs/{codename}.txt']Synkaeon {version}[/URL][/TD]
+[TD][B]Changelog:[/B] [URL='https://raw.githubusercontent.com/Synkaeon/OTA/cnb/changelogs/{codename}.txt']Latest changes[/URL][/TD]
 [/TR]
 [TR]
 [TD][B]Build author:[/B] {author}[/TD]
@@ -83,4 +88,4 @@ Synkaeon is a fast-moving Android ROM that stays stable enough for daily use, wi
 [/TR]
 [/TABLE]
 
-[CENTER]Built on AOSP and [URL='https://github.com/LineageOS']LineageOS[/URL]. Thanks to everyone whose work is in here![/CENTER]
+[CENTER]Built on AOSP and [URL='https://github.com/LineageOS']LineageOS[/URL]. Thanks to our maintainers, testers and donors, and to everyone whose work is in here![/CENTER]
